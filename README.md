@@ -16,7 +16,7 @@ Do registro da solicitação à resolução: chamados, equipes, prazos de atendi
 
 ![Painel de atendimento do HelpDesk](./04-painel.png)
 
-[Funcionalidades](#funcionalidades) · [Perfis de acesso](#perfis-de-acesso) · [Arquitetura](#arquitetura) · [Tecnologias](#tecnologias) · [Galeria do sistema](#galeria-do-sistema) · [Contato](#contato)
+[Funcionalidades](#funcionalidades) · [Perfis de acesso](#perfis-de-acesso) · [Visão do usuário](#visão-do-usuário) · [Arquitetura](#arquitetura) · [Tecnologias](#tecnologias) · [Galeria do sistema](#galeria-do-sistema) · [Contato](#contato)
 
 ## O projeto
 
@@ -48,6 +48,74 @@ O frontend utiliza React e TypeScript. O backend é uma API Java com Spring Boot
 | **Usuário** | Acompanha somente os próprios chamados. | Sem acesso administrativo. |
 
 A divisão das filas organiza o trabalho. As permissões são verificadas na API, não apenas pela presença ou ausência de menus no frontend.
+
+## Visão do usuário
+
+**Esta seção mostra exclusivamente o acesso do perfil `USUARIO`, sem os menus administrativos.** Na versão atual, Atendente não é um cargo separado: a antiga conta de demonstração de atendente também utiliza o perfil Usuário.
+
+| Menu disponível | O que o usuário pode acessar |
+| --- | --- |
+| **Início** | Painel e indicadores dos próprios chamados. |
+| **Chamados** | Listagem, pesquisa e filtros restritos às solicitações que criou. |
+| **Meus chamados** | Acompanhamento dos próprios chamados. Não abre a fila de outras pessoas. |
+| **Novo chamado** | Registro de uma solicitação, com categoria, prioridade, descrição e anexos. |
+| **Base de conhecimento** | Pesquisa, leitura e avaliação dos artigos publicados. Sem criação ou edição de artigos. |
+| **Minha conta** | Somente as abas pessoais **Perfil**, **Segurança** e **Privacidade**. |
+
+Não aparecem os menus **Usuários**, **Categorias**, **Relatórios** ou **Saúde do sistema**. As filas internas de Desenvolvimento e Infraestrutura também não estão disponíveis para esse perfil.
+
+Em **Minha conta**, o usuário pode cuidar do próprio perfil, senha, MFA, sessões e solicitações de privacidade. Não vê configurações gerais, SLA, modelos de notificação, respostas predefinidas, automações, auditoria ou gestão de incidentes.
+
+Nos seus chamados, pode acompanhar a conversa pública e os anexos. **Notas internas e histórico administrativo não são exibidos.** As notificações do cabeçalho também pertencem à própria conta.
+
+<details open>
+<summary><strong>Início: painel e os seis menus do Usuário</strong></summary>
+
+![Painel do perfil Usuário, com apenas seus seis menus permitidos](./33-visao-usuario.png)
+
+</details>
+
+<details>
+<summary><strong>Chamados e Meus chamados: apenas solicitações próprias</strong></summary>
+
+![Menu Chamados no perfil Usuário, sem acesso a chamados de terceiros](./44-usuario-chamados.png)
+![Menu Meus chamados no perfil Usuário](./34-chamados-usuario.png)
+![Conversa pública de um chamado próprio, sem notas internas ou histórico administrativo](./51-usuario-conversa.png)
+![Anexos de um chamado próprio](./52-usuario-anexos.png)
+
+</details>
+
+<details>
+<summary><strong>Novo chamado: abertura de solicitação pelo Usuário</strong></summary>
+
+![Formulário de novo chamado com acesso de Usuário](./45-usuario-novo-chamado.png)
+
+</details>
+
+<details>
+<summary><strong>Base de conhecimento: leitura, sem administração</strong></summary>
+
+![Base de conhecimento do Usuário, sem botões de criação ou edição](./46-usuario-conhecimento.png)
+![Leitura e avaliação de artigo com perfil Usuário](./47-usuario-artigo.png)
+
+</details>
+
+<details>
+<summary><strong>Minha conta: Perfil, Segurança e Privacidade pessoais</strong></summary>
+
+![Perfil pessoal do Usuário](./48-usuario-perfil.png)
+![Segurança da própria conta, sem políticas administrativas](./49-usuario-seguranca.png)
+![Solicitações e dados pessoais, sem atendimento de pedidos de terceiros](./50-usuario-privacidade.png)
+
+</details>
+
+<details>
+<summary><strong>Notificações pessoais e menu mobile do Usuário</strong></summary>
+
+![Notificações da própria conta](./54-usuario-notificacoes.png)
+![Menu mobile com os seis itens permitidos ao Usuário](./53-usuario-menu-mobile.png)
+
+</details>
 
 ## Arquitetura
 
@@ -93,6 +161,8 @@ Capturas reais do ambiente local de demonstração, realizadas em **9 de setembr
 Os números, estados e prazos exibidos refletem a base de testes naquele momento. As imagens documentam a interface; não representam um ensaio de carga, certificação de segurança ou implantação pública do sistema.
 
 Clique nas seções para expandir. Cada imagem pode ser aberta em tamanho original.
+
+**Separação por perfil:** as telas exclusivas do Usuário estão na [seção acima](#visão-do-usuário). Na galeria abaixo, a seção de acesso é pública; as demais mostram a operação dos perfis internos de Desenvolvimento e Infraestrutura. Os controles administrativos dessas imagens não ficam disponíveis ao Usuário.
 
 <details>
 <summary><strong>01. Acesso, cadastro e aviso de privacidade</strong></summary>
@@ -140,14 +210,12 @@ Clique nas seções para expandir. Cada imagem pode ser aberta em tamanho origin
 </details>
 
 <details>
-<summary><strong>05. Usuários, categorias e visões por perfil</strong></summary>
+<summary><strong>05. Administração de usuários, categorias e perfil Infraestrutura</strong></summary>
 
 ![Diretório e gestão de usuários](./11-usuarios.png)
 ![Cadastro administrativo de usuário](./38-novo-usuario.png)
 ![Catálogo de categorias](./12-categorias.png)
 ![Formulário de categoria](./37-nova-categoria.png)
-![Painel do usuário comum](./33-visao-usuario.png)
-![Chamados do próprio usuário](./34-chamados-usuario.png)
 ![Painel com perfil de Infraestrutura](./35-visao-infraestrutura.png)
 ![Fila de atendimento com perfil de Infraestrutura](./36-fila-perfil-infraestrutura.png)
 
