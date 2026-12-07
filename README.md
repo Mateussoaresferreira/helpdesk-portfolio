@@ -4,7 +4,11 @@
 
 O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informação, Marketing e Compras. Cada empresa pode configurar o portal, as equipes e os prazos de atendimento. O solicitante acompanha o pedido, e o gestor vê a fila e os indicadores da operação.
 
-[Galeria do sistema](docs/galeria.md) · [Acesso por perfil](docs/acesso-por-perfil.md) · [Arquitetura e decisões técnicas](docs/arquitetura.md) · [LinkedIn](https://www.linkedin.com/in/mateus-soares-0a85a8224/)
+**Telas** · [Atendimento e compras](docs/galeria.md#atendimento-e-compras) · [Configuração da empresa](docs/galeria.md#configuração-da-empresa) · [Portal do solicitante](docs/galeria.md#experiência-do-solicitante) · [Saúde do SaaS](docs/galeria.md#operação-da-plataforma)
+
+**Perfis** · [Solicitante](docs/acesso-por-perfil.md#solicitante) · [Compras](docs/acesso-por-perfil.md#compras) · [Administrador](docs/acesso-por-perfil.md#administrador-do-piloto)
+
+[Galeria completa](docs/galeria.md) · [Comparação por perfil](docs/acesso-por-perfil.md) · [Arquitetura e decisões técnicas](docs/arquitetura.md) · [LinkedIn](https://www.linkedin.com/in/mateus-soares-0a85a8224/)
 
 [![Painel operacional com volume de chamados, evolução diária e indicadores de SLA](imagens/03-painel-kpis.png)](docs/galeria.md#atendimento-e-compras)
 
