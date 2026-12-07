@@ -1,8 +1,8 @@
 # Galeria do HelpDesk 4.0
 
-[Voltar ao portfólio](../README.md) · [Arquitetura e decisões técnicas](arquitetura.md)
+[Voltar ao portfólio](../README.md) · [Arquitetura e decisões técnicas](arquitetura.md) · [Comparação por perfil](acesso-por-perfil.md)
 
-As 33 capturas foram feitas no navegador após executar o HelpDesk na homologação SaaS local. Os chamados com o prefixo “Validação operacional” foram abertos e atendidos pela API da aplicação. Categorias, responsáveis, transições, notificações, anexos e exportações foram gravados no PostgreSQL. Os endereços das contas foram ocultados nas imagens.
+As capturas foram feitas no navegador após executar o HelpDesk na homologação SaaS local. A galeria geral reúne 33 imagens e a comparação por perfil inclui outras 10. Os chamados com o prefixo “Validação operacional” foram abertos e atendidos pela API da aplicação. Categorias, responsáveis, transições, notificações, anexos e exportações foram gravados no PostgreSQL. Os endereços das contas foram ocultados nas imagens.
 
 O painel também contabiliza os registros do ensaio de carga já presentes no piloto. Seus indicadores descrevem aquele ambiente na hora da captura. A fatura foi gerada e confirmada no modo de simulação da homologação.
 

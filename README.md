@@ -4,7 +4,7 @@
 
 O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informação, Marketing e Compras. Cada empresa pode configurar o portal, as equipes e os prazos de atendimento. O solicitante acompanha o pedido, e o gestor vê a fila e os indicadores da operação.
 
-[Galeria do sistema](docs/galeria.md) · [Arquitetura e decisões técnicas](docs/arquitetura.md) · [LinkedIn](https://www.linkedin.com/in/mateus-soares-0a85a8224/)
+[Galeria do sistema](docs/galeria.md) · [Acesso por perfil](docs/acesso-por-perfil.md) · [Arquitetura e decisões técnicas](docs/arquitetura.md) · [LinkedIn](https://www.linkedin.com/in/mateus-soares-0a85a8224/)
 
 [![Painel operacional com volume de chamados, evolução diária e indicadores de SLA](imagens/03-painel-kpis.png)](docs/galeria.md#atendimento-e-compras)
 
@@ -28,8 +28,9 @@ O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informaçã
 
 | Ensaio | Resultado |
 | --- | --- |
-| Regressão automatizada | 145 testes de backend e 42 de frontend aprovados na revisão atual. |
+| Regressão automatizada | 145 testes de backend e 43 de frontend aprovados em homologação. |
 | Operação funcional em homologação | Encaminhamento em 10 categorias e 6 equipes, resolução, fechamento, três resultados de compra, anexo, exportação CSV e autorização por perfil conferidos. |
+| Acesso por perfil | Quatro sessões no Chrome, com bloqueio de acesso cruzado na busca, nos detalhes, nos comentários e no download de anexos. |
 | Exportação interrompida | Reinício após gravar 2.000 linhas e retomada até **52.747 chamados**, sem identificadores duplicados. |
 | Recuperação a partir de uma cópia protegida | Seis portais, **77.024 chamados** e **3.744 arquivos** restaurados em um ensaio local com armazenamento compatível com S3. |
 
