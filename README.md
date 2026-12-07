@@ -4,6 +4,8 @@
 
 O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informação, Marketing e Compras. Cada empresa pode configurar o portal, as equipes e os prazos de atendimento. O solicitante acompanha o pedido, e o gestor vê a fila e os indicadores da operação.
 
+Este portfólio reúne a documentação, as telas do sistema e os resultados dos testes. O código da aplicação fica em um repositório separado.
+
 **Telas** · [Atendimento e compras](docs/galeria.md#atendimento-e-compras) · [Configuração da empresa](docs/galeria.md#configuração-da-empresa) · [Portal do solicitante](docs/galeria.md#experiência-do-solicitante) · [Saúde do SaaS](docs/galeria.md#operação-da-plataforma)
 
 **Perfis** · [Solicitante](docs/acesso-por-perfil.md#solicitante) · [Compras](docs/acesso-por-perfil.md#compras) · [Administrador](docs/acesso-por-perfil.md#administrador-do-piloto)
@@ -22,11 +24,17 @@ O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informaçã
 | Gestão | O painel acompanha volume, prazos, categorias e satisfação. Exportações CSV e JSON rodam em segundo plano. |
 | Administração | Configuração por empresa, gestão de equipes, automações e trilha de auditoria. Cada solicitante consulta seus chamados no SaaS. Os chamados confidenciais têm regras adicionais de acesso por equipe. |
 
+## Uma compra do pedido à entrega
+
+1. O solicitante abre o pedido e acompanha a aprovação na própria conta. [Ver como o solicitante acompanha](docs/acesso-por-perfil.md#solicitante)
+2. A equipe de Compras recebe a requisição. A categoria e o valor determinam quem pode aprová-la. [Ver a decisão e o registro da entrega](docs/acesso-por-perfil.md#compras)
+3. O administrador consulta os relatórios e configura as alçadas usadas pelo sistema. [Ver a configuração do administrador](docs/acesso-por-perfil.md#administrador-do-piloto)
+
 ## Decisões de arquitetura
 
 - **Monólito modular com portas e adaptadores.** Os casos de uso de chamados definem os contratos de persistência. Spring, JPA, PostgreSQL, SMTP e armazenamento entram nas bordas. Spring Modulith e ArchUnit verificam limites entre módulos.
 - **Banco PostgreSQL por empresa.** A API compartilhada resolve a empresa pelo domínio e usa credenciais e limites de conexão próprios. O piloto local usou uma instância PostgreSQL compartilhada.
-- **Processamento assíncrono retomável.** As exportações gravam cada parte e seu cursor em uma transação. O processamento continua após reiniciar a aplicação, e a autorização é conferida no download.
+- **Filas persistidas no PostgreSQL.** E-mails e exportações são processados em segundo plano. Os trabalhadores de exportação usam `FOR UPDATE SKIP LOCKED` para pular trabalhos já bloqueados por outro trabalhador. Cada lote grava o avanço junto com os dados do arquivo, permitindo retomar após um reinício. [Ver as decisões de dados e capacidade](docs/arquitetura.md#dados-e-capacidade)
 
 ## Evidências de homologação local
 
@@ -40,4 +48,4 @@ O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informaçã
 
 **Stack** · Java 25 · Spring Boot 4.1 · Spring Modulith · PostgreSQL 17 · Flyway · React · TypeScript · Docker · JUnit · Testcontainers · Playwright.
 
-Este repositório público reúne a apresentação, as capturas e as decisões técnicas do projeto. As capturas mostram operações executadas no HelpDesk de homologação e registradas pelo PostgreSQL. Os chamados de validação identificam o fluxo testado. Os indicadores do painel também incluem a massa de carga documentada na galeria.
+As capturas e os ensaios vêm da homologação local. O painel inclui a massa de teste de carga, e a cobrança da demonstração usa o modo simulado.
