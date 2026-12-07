@@ -1,6 +1,6 @@
 # Arquitetura e decisões técnicas
 
-[Voltar ao portfólio](../README.md) · [Galeria do sistema](galeria.md)
+[Voltar ao portfólio](../README.md) · [Galeria do sistema](galeria.md) · [Tecnologias e por que foram escolhidas](tecnologias.md)
 
 ## Componentes
 
