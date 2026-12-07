@@ -6,7 +6,7 @@ O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informaçã
 
 [Galeria do sistema](docs/galeria.md) · [Arquitetura e decisões técnicas](docs/arquitetura.md) · [LinkedIn](https://www.linkedin.com/in/mateus-soares-0a85a8224/)
 
-[![Painel operacional com volume de chamados, evolução diária e indicadores de SLA](imagens/04-painel-operacional.png)](docs/galeria.md#atendimento-e-indicadores)
+[![Painel operacional com volume de chamados, evolução diária e indicadores de SLA](imagens/03-painel-kpis.png)](docs/galeria.md#atendimento-e-compras)
 
 ## O que o sistema faz
 
@@ -16,7 +16,7 @@ O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informaçã
 | Compras | A categoria e o valor definem a alçada. O aprovador decide, a equipe responsável registra o pedido e a entrega, e o solicitante acompanha cada etapa. |
 | Autoatendimento | O portal oferece catálogo de serviços, formulários, artigos publicados e histórico de notificações. |
 | Gestão | O painel acompanha volume, prazos, categorias e satisfação. Exportações CSV e JSON rodam em segundo plano. |
-| Administração | Configuração por empresa, gestão de equipes, automações e trilha de auditoria. Os chamados confidenciais têm regras de acesso por equipe. |
+| Administração | Configuração por empresa, gestão de equipes, automações e trilha de auditoria. Cada solicitante consulta seus chamados no SaaS. Os chamados confidenciais têm regras adicionais de acesso por equipe. |
 
 ## Decisões de arquitetura
 
@@ -28,10 +28,11 @@ O HelpDesk reúne chamados de TI, Desenvolvimento, RH, Segurança da Informaçã
 
 | Ensaio | Resultado |
 | --- | --- |
-| Regressão automatizada | 145 testes de backend, 42 de frontend e 27 cenários de navegador aprovados em suítes e retestes. |
+| Regressão automatizada | 145 testes de backend e 42 de frontend aprovados na revisão atual. |
+| Operação funcional em homologação | Encaminhamento em 10 categorias e 6 equipes, resolução, fechamento, três resultados de compra, anexo, exportação CSV e autorização por perfil conferidos. |
 | Exportação interrompida | Reinício após gravar 2.000 linhas e retomada até **52.747 chamados**, sem identificadores duplicados. |
 | Recuperação a partir de uma cópia protegida | Seis portais, **77.024 chamados** e **3.744 arquivos** restaurados em um ensaio local com armazenamento compatível com S3. |
 
 **Stack** · Java 25 · Spring Boot 4.1 · Spring Modulith · PostgreSQL 17 · Flyway · React · TypeScript · Docker · JUnit · Testcontainers · Playwright.
 
-Este repositório público reúne a apresentação, as capturas e as decisões técnicas do projeto. As telas foram capturadas em uma instalação local isolada, com dados sintéticos.
+Este repositório público reúne a apresentação, as capturas e as decisões técnicas do projeto. As capturas mostram operações executadas no HelpDesk de homologação e registradas pelo PostgreSQL. Os chamados de validação identificam o fluxo testado. Os indicadores do painel também incluem a massa de carga documentada na galeria.

@@ -2,118 +2,50 @@
 
 [Voltar ao portfólio](../README.md) · [Arquitetura e decisões técnicas](arquitetura.md)
 
-Capturas da aplicação em execução no Chrome. Preparei um ambiente descartável com PostgreSQL, API Java e a interface compilada. Configurei um portal fictício e cadastrei usuários, chamados, pedidos e artigos de demonstração. Em seguida, naveguei com sessões separadas para gestor, atendente e solicitante. Os números das telas vêm dessa base sintética.
+As 33 capturas foram feitas no navegador após executar o HelpDesk na homologação SaaS local. Os chamados com o prefixo “Validação operacional” foram abertos e atendidos pela API da aplicação. Categorias, responsáveis, transições, notificações, anexos e exportações foram gravados no PostgreSQL. Os endereços das contas foram ocultados nas imagens.
 
-## Atendimento e indicadores
+O painel também contabiliza os registros do ensaio de carga já presentes no piloto. Seus indicadores descrevem aquele ambiente na hora da captura. A fatura foi gerada e confirmada no modo de simulação da homologação.
 
-![Painel de atendimento e indicadores de SLA por período](../imagens/04-painel-operacional.png)
+## Atendimento e compras
 
-<details>
-<summary>Ver o painel completo, a fila e o detalhe de um chamado</summary>
+![Painel operacional com volume de chamados, indicadores de SLA e satisfação](../imagens/03-painel-kpis.png)
 
-**Painel completo**
-![Indicadores, distribuição por categoria e histórico do painel](../imagens/05-painel-indicadores-completos.png)
+| Fluxo | Evidência |
+| --- | --- |
+| Filtrar e encaminhar | [Chamados da categoria Desenvolvimento](../imagens/10-categoria-desenvolvimento.png) |
+| Resolver e fechar | [Chamado resolvido](../imagens/05-chamado-resolvido.png) · [Chamado fechado](../imagens/06-chamado-fechado.png) |
+| Pausar o SLA | [Aguardando retorno do solicitante](../imagens/07-sla-em-pausa.png) |
+| Revisar compras | [Fila pendente](../imagens/04-compras-pendentes.png) · [Compra entregue](../imagens/08-compra-entregue.png) · [Compra recusada](../imagens/09-compra-recusada.png) |
+| Ver o histórico | [Anexo da validação](../imagens/11-anexo-validado.png) · [Trilha do chamado](../imagens/12-auditoria-do-chamado.png) |
+| Exportar | [Relatório com CSV pronto para baixar](../imagens/13-relatorios-e-exportacao.png) |
 
-**Fila de chamados**
-![Chamados com filtros, prioridade e situação](../imagens/06-fila-de-chamados.png)
+## Configuração da empresa
 
-**Fila de SLA**
-![Fila com prazos de primeira resposta e resolução](../imagens/07-fila-de-sla.png)
+![Equipes com responsáveis pela distribuição dos chamados](../imagens/20-configuracao-equipes.png)
 
-**Conversa do chamado**
-![Detalhe com conversa, responsável e dados do SLA](../imagens/08-detalhe-e-conversa.png)
+| Configuração | Evidência |
+| --- | --- |
+| Perfil e segurança | [Perfil](../imagens/14-configuracao-perfil.png) · [Segurança da conta](../imagens/15-configuracao-seguranca.png) · [Privacidade](../imagens/16-configuracao-privacidade.png) |
+| Organização do atendimento | [Calendário de SLA](../imagens/17-configuracao-sla.png) · [Portal e catálogo](../imagens/18-configuracao-catalogo.png) · [Convites](../imagens/19-configuracao-convites.png) |
+| Compras e plano | [Alçadas](../imagens/21-configuracao-compras.png) · [Fatura em modo simulado](../imagens/22-configuracao-assinatura.png) |
+| Comunicação | [Notificações](../imagens/23-configuracao-notificacoes.png) · [Resposta predefinida](../imagens/24-configuracao-respostas.png) · [Automação](../imagens/25-configuracao-automacao.png) |
+| Rastreabilidade | [Auditoria administrativa](../imagens/26-configuracao-auditoria.png) |
 
-**Anexos e histórico**
-![Arquivos vinculados ao chamado](../imagens/09-anexos.png)
-![Histórico de interações do chamado](../imagens/10-historico.png)
+## Experiência do solicitante
 
-**Visão do atendente em tema escuro**
-![Painel da equipe de atendimento](../imagens/24-painel-do-atendente.png)
+![Lista de chamados na sessão da pessoa que os abriu](../imagens/27-meus-chamados.png)
 
-</details>
+| Fluxo | Evidência |
+| --- | --- |
+| Acesso à conta | [Login](../imagens/01-login.png) · [Recuperação de senha](../imagens/02-recuperacao.png) |
+| Autoatendimento | [Catálogo](../imagens/28-catalogo.png) · [Base de conhecimento](../imagens/29-base-de-conhecimento.png) |
+| Acompanhar atualizações | [Central de notificações](../imagens/30-notificacoes.png) |
+| Acessar pelo celular | [Portal](../imagens/31-portal-mobile.png) · [Minha conta](../imagens/32-conta-mobile.png) |
 
-## Compras e aprovações
+A prova abriu casos com duas contas de solicitante. A API confirmou que a segunda conta só listava seus registros e devolveu 404 ao consultar o detalhe, a conversa e o anexo do chamado de outra pessoa. O navegador também conferiu a tentativa de abrir o chamado por um link direto.
 
-<details open>
-<summary>Ver alçadas, decisão, pedido e entrega</summary>
+## Operação da plataforma
 
-![Solicitação de compra aguardando aprovação](../imagens/11-aprovacao-de-compra.png)
-![Compra aprovada com registro do pedido e da entrega](../imagens/12-pedido-e-entrega.png)
-![Configuração de faixas e aprovadores de compras](../imagens/17-alcadas-de-compra.png)
+![Painel local de saúde da plataforma com API, Java e espera do banco](../imagens/33-saude-da-plataforma.png)
 
-</details>
-
-## Autoatendimento
-
-<details>
-<summary>Ver a experiência do solicitante</summary>
-
-**Início, abertura e acompanhamento**
-![Portal inicial do solicitante com atalhos de atendimento](../imagens/25-inicio-do-solicitante.png)
-![Formulário para abrir um chamado](../imagens/26-abertura-de-chamado.png)
-![Meus chamados com os pedidos do solicitante](../imagens/27-meus-chamados.png)
-
-**Catálogo e conhecimento**
-![Catálogo de serviços com formulários da empresa](../imagens/28-catalogo-de-servicos.png)
-![Formulário específico de solicitação de acesso](../imagens/41-formulario-de-servico.png)
-![Base de conhecimento com busca e artigos](../imagens/29-base-de-conhecimento.png)
-![Artigo publicado de exemplo na base](../imagens/30-artigo-da-base.png)
-
-**Notificações**
-![Central de notificações do solicitante com filtros](../imagens/31-central-de-notificacoes.png)
-
-</details>
-
-## Relatórios e exportações
-
-<details>
-<summary>Ver indicadores, exportações e operações em lote</summary>
-
-![Relatório por período com exportação pronta para baixar](../imagens/13-relatorios-e-exportacao.png)
-![Operações administrativas em lote](../imagens/14-operacoes-em-lote.png)
-
-</details>
-
-## Administração da empresa
-
-<details>
-<summary>Ver equipes, SLA, personalização, assinatura e auditoria</summary>
-
-![Cadastro e gerenciamento de equipes de atendimento](../imagens/15-equipes-e-distribuicao.png)
-![Configuração de horário de atendimento e prazos](../imagens/16-calendarizacao-do-sla.png)
-![Personalização do portal e configuração de catálogo](../imagens/18-configuracao-do-portal.png)
-![Plano, consumo e cotas em modo simulado](../imagens/19-assinatura-simulada.png)
-![Regra de automação para avisar sobre chamado urgente](../imagens/20-automacoes.png)
-![Preferências de notificações por evento](../imagens/36-modelos-de-notificacao.png)
-![Respostas predefinidas para o atendimento](../imagens/37-respostas-predefinidas.png)
-![Auditoria administrativa](../imagens/21-auditoria.png)
-![Gerenciamento de usuários e seus perfis](../imagens/22-usuarios.png)
-![Categorias de atendimento e seus estados](../imagens/23-categorias.png)
-![Diagnóstico local e indicadores da aplicação](../imagens/39-saude-do-sistema.png)
-
-</details>
-
-## Acesso, conta e privacidade
-
-<details>
-<summary>Ver login, cadastro, segurança e direitos do titular</summary>
-
-![Tela de login do HelpDesk](../imagens/01-acesso.png)
-![Formulário de cadastro](../imagens/02-cadastro.png)
-![Aviso público de privacidade](../imagens/03-aviso-de-privacidade.png)
-![Segurança da conta e configuração de autenticação em duas etapas](../imagens/32-seguranca-da-conta.png)
-![Perfil pessoal do solicitante](../imagens/40-perfil-do-solicitante.png)
-![Página do titular para copiar dados ou registrar um pedido](../imagens/33-direitos-de-privacidade.png)
-![Fila de privacidade para a equipe responsável](../imagens/38-atendimento-de-privacidade.png)
-
-</details>
-
-## Interface no celular
-
-<details>
-<summary>Ver o portal e o menu em uma tela de 390 pixels</summary>
-
-![Início do solicitante em celular](../imagens/34-portal-no-celular.png)
-![Menu móvel do solicitante](../imagens/35-menu-no-celular.png)
-
-</details>
+O diagnóstico agrega as métricas reais da API compartilhada. O acesso de leitura é independente da administração das empresas.

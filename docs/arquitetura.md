@@ -30,6 +30,8 @@ O backend é um monólito modular. Chamados, identidade, equipes, catálogo, con
 
 ### Compras e autorização
 
+No modo SaaS, o solicitante acessa seus próprios chamados. A mesma autorização vale para o detalhe, a conversa e os anexos. O atendimento interno segue o escopo do perfil e as regras de confidencialidade por equipe.
+
 A alçada identifica quem pode aprovar pelo setor e pelo valor estimado. O solicitante acompanha o andamento e recebe a decisão. Depois da aprovação, pedido e entrega são ações da equipe responsável ou da administração. O histórico registra a decisão e as mudanças do pedido.
 
 ### Dados e capacidade
@@ -45,4 +47,4 @@ A alçada identifica quem pode aprovar pelo setor e pelo valor estimado. O solic
 
 Os testes de backend incluem regras de domínio, arquitetura e integração com PostgreSQL. No navegador, os fluxos dão a cada perfil sua própria sessão, cobrem atendimento e compras e conferem acesso a notificações e anexos. A homologação também validou exportações sob uso concorrente e recuperação a partir de cópias protegidas.
 
-As medições publicadas são da homologação local com dados sintéticos. A cobrança aparece na galeria em modo simulado.
+As medições foram feitas em homologação local. As capturas mostram o estado persistido após operações funcionais, e o painel agrega também os registros sintéticos do teste de carga. O diagnóstico da plataforma fica em um painel local separado, com acesso de leitura. A cobrança da galeria está no modo de homologação.
