@@ -32,7 +32,7 @@ Este portfólio reúne a documentação, as telas do sistema e os resultados dos
 
 ## Decisões de arquitetura
 
-- **Monólito modular com portas e adaptadores.** Os casos de uso de chamados definem os contratos de persistência. Spring, JPA, PostgreSQL, SMTP e armazenamento entram nas bordas. Spring Modulith e ArchUnit verificam limites entre módulos.
+- **Monólito modular com arquitetura hexagonal.** Os casos de uso definem os contratos, e os adaptadores conectam HTTP, persistência e serviços externos. [Ver exemplos de hexagonal, DDD, SOLID e padrões de projeto](docs/arquitetura.md#arquitetura-hexagonal)
 - **Banco PostgreSQL por empresa.** A API compartilhada resolve a empresa pelo domínio e usa credenciais e limites de conexão próprios. O piloto local usou uma instância PostgreSQL compartilhada.
 - **Filas persistidas no PostgreSQL.** E-mails e exportações são processados em segundo plano. Os trabalhadores de exportação usam `FOR UPDATE SKIP LOCKED` para pular trabalhos já bloqueados por outro trabalhador. Cada lote grava o avanço junto com os dados do arquivo, permitindo retomar após um reinício. [Ver as decisões de dados e capacidade](docs/arquitetura.md#dados-e-capacidade)
 
