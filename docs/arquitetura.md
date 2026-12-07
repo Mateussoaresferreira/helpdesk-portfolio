@@ -1,6 +1,6 @@
 # Arquitetura e decisões técnicas
 
-[Voltar ao portfólio](../README.md) · [Galeria do sistema](galeria.md) · [Tecnologias e por que foram escolhidas](tecnologias.md)
+[Voltar ao portfólio](../README.md) · [Galeria do sistema](galeria.md) · [Tecnologias e por que foram escolhidas](tecnologias.md) · [Segurança, LGPD e desempenho](seguranca-e-desempenho.md)
 
 [Hexagonal](#arquitetura-hexagonal) · [DDD](#ddd-no-domínio) · [SOLID](#solid-no-código) · [Padrões de projeto](#padrões-de-projeto)
 

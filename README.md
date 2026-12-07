@@ -10,7 +10,7 @@ Este portfólio reúne a documentação, as telas do sistema e os resultados dos
 
 **Perfis** · [Solicitante](docs/acesso-por-perfil.md#solicitante) · [Compras](docs/acesso-por-perfil.md#compras) · [Administrador](docs/acesso-por-perfil.md#administrador-do-piloto)
 
-[Galeria completa](docs/galeria.md) · [Comparação por perfil](docs/acesso-por-perfil.md) · [Arquitetura e decisões técnicas](docs/arquitetura.md) · [Tecnologias e por que foram escolhidas](docs/tecnologias.md) · [LinkedIn](https://www.linkedin.com/in/mateus-soares-0a85a8224/)
+[Galeria completa](docs/galeria.md) · [Comparação por perfil](docs/acesso-por-perfil.md) · [Arquitetura e decisões técnicas](docs/arquitetura.md) · [Tecnologias e por que foram escolhidas](docs/tecnologias.md) · [Segurança, LGPD e testes de carga](docs/seguranca-e-desempenho.md) · [LinkedIn](https://www.linkedin.com/in/mateus-soares-0a85a8224/)
 
 [![Painel operacional com volume de chamados, evolução diária e indicadores de SLA](imagens/03-painel-kpis.png)](docs/galeria.md#atendimento-e-compras)
 
@@ -37,6 +37,8 @@ Este portfólio reúne a documentação, as telas do sistema e os resultados dos
 - **Filas persistidas no PostgreSQL.** E-mails e exportações são processados em segundo plano. Os trabalhadores de exportação usam `FOR UPDATE SKIP LOCKED` para pular trabalhos já bloqueados por outro trabalhador. Cada lote grava o avanço junto com os dados do arquivo, permitindo retomar após um reinício. [Ver as decisões de dados e capacidade](docs/arquitetura.md#dados-e-capacidade)
 
 ## Evidências de homologação local
+
+[Ver resultados de carga HTTP, índices e testes de isolamento](docs/seguranca-e-desempenho.md)
 
 | Ensaio | Resultado |
 | --- | --- |

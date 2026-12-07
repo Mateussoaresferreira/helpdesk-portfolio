@@ -1,0 +1,899 @@
+{
+  "ambiente": "Homologação local com massa sintética",
+  "escopo": "Agregados dos relatórios de execução",
+  "http": {
+    "pool3": {
+      "dataLocal": "2026-12-06",
+      "cenario": "Empresa de carga com três conexões",
+      "portaisNaConfiguracao": 4,
+      "duracaoSegundos": 180,
+      "atendentesAdicionaisNaEmpresaDeCarga": 12,
+      "atendentesComConsultasAnaliticas": 3,
+      "requisicoesMedidas": 15627,
+      "respostas503": {
+        "relatorio": 3,
+        "painel": 0
+      },
+      "poolEmpresaDeCarga": {
+        "maximo": 3,
+        "amostras": 166,
+        "amostrasComEspera": 129
+      },
+      "latenciasNaEmpresaDeCarga": {
+        "fila": {
+          "total": 808,
+          "status": {
+            "200": 808
+          },
+          "p95Ms": 309,
+          "p99Ms": 612
+        },
+        "filaSla": {
+          "total": 180,
+          "status": {
+            "200": 180
+          },
+          "p95Ms": 507,
+          "p99Ms": 1182
+        },
+        "painel": {
+          "total": 180,
+          "status": {
+            "200": 180
+          },
+          "p95Ms": 560,
+          "p99Ms": 1327
+        },
+        "relatorioSincrono": {
+          "total": 45,
+          "status": {
+            "200": 45
+          },
+          "p95Ms": 1116,
+          "p99Ms": 1277
+        },
+        "resumoAtendente": {
+          "total": 120,
+          "status": {
+            "200": 119,
+            "503": 1
+          },
+          "p95Ms": 995,
+          "p99Ms": 1574
+        },
+        "relatorioMilChamadosAtendente": {
+          "total": 120,
+          "status": {
+            "200": 118,
+            "503": 2
+          },
+          "p95Ms": 1051,
+          "p99Ms": 1485
+        },
+        "abertura": {
+          "total": 120,
+          "status": {
+            "201": 120
+          },
+          "p95Ms": 752,
+          "p99Ms": 1287
+        },
+        "upload": {
+          "total": 112,
+          "status": {
+            "201": 112
+          },
+          "p95Ms": 1202,
+          "p99Ms": 1963
+        }
+      },
+      "leiturasDeOutrosPortais": 0,
+      "anexosComHashConferidoNaEmpresaDeCarga": 11,
+      "exportacoesVerificadas": []
+    },
+    "pool4": {
+      "dataLocal": "2026-12-06",
+      "cenario": "Empresa de carga com quatro conexões",
+      "portaisNaConfiguracao": 4,
+      "duracaoSegundos": 180,
+      "atendentesAdicionaisNaEmpresaDeCarga": 12,
+      "atendentesComConsultasAnaliticas": 3,
+      "requisicoesMedidas": 18570,
+      "respostas503": {
+        "relatorio": 2,
+        "painel": 0
+      },
+      "poolEmpresaDeCarga": {
+        "maximo": 4,
+        "amostras": 169,
+        "amostrasComEspera": 45,
+        "falhasColeta": 0
+      },
+      "latenciasNaEmpresaDeCarga": {
+        "fila": {
+          "total": 886,
+          "status": {
+            "200": 886
+          },
+          "p95Ms": 133,
+          "p99Ms": 337
+        },
+        "filaSla": {
+          "total": 180,
+          "status": {
+            "200": 180
+          },
+          "p95Ms": 161,
+          "p99Ms": 410
+        },
+        "painel": {
+          "total": 180,
+          "status": {
+            "200": 180
+          },
+          "p95Ms": 202,
+          "p99Ms": 806
+        },
+        "relatorioSincrono": {
+          "total": 45,
+          "status": {
+            "200": 45
+          },
+          "p95Ms": 373,
+          "p99Ms": 938
+        },
+        "resumoAtendente": {
+          "total": 120,
+          "status": {
+            "200": 119,
+            "503": 1
+          },
+          "p95Ms": 765,
+          "p99Ms": 806
+        },
+        "relatorioMilChamadosAtendente": {
+          "total": 120,
+          "status": {
+            "200": 119,
+            "503": 1
+          },
+          "p95Ms": 696,
+          "p99Ms": 760
+        },
+        "abertura": {
+          "total": 120,
+          "status": {
+            "201": 120
+          },
+          "p95Ms": 351,
+          "p99Ms": 480
+        },
+        "upload": {
+          "total": 113,
+          "status": {
+            "201": 113
+          },
+          "p95Ms": 374,
+          "p99Ms": 707
+        }
+      },
+      "leiturasDeOutrosPortais": 0,
+      "anexosComHashConferidoNaEmpresaDeCarga": 11,
+      "exportacoesVerificadas": []
+    },
+    "exportacoes4": {
+      "dataLocal": "2026-12-07",
+      "cenario": "Quatro portais com exportação em segundo plano",
+      "portaisNaConfiguracao": 4,
+      "duracaoSegundos": 180,
+      "atendentesAdicionaisNaEmpresaDeCarga": 12,
+      "atendentesComConsultasAnaliticas": 3,
+      "requisicoesMedidas": 17521,
+      "respostas503": {
+        "relatorio": 4,
+        "painel": 0
+      },
+      "poolEmpresaDeCarga": {
+        "maximo": 4,
+        "amostras": 164,
+        "amostrasComEspera": 117,
+        "falhasColeta": 0
+      },
+      "latenciasNaEmpresaDeCarga": {
+        "fila": {
+          "total": 785,
+          "status": {
+            "200": 785
+          },
+          "p95Ms": 390,
+          "p99Ms": 720
+        },
+        "filaSla": {
+          "total": 179,
+          "status": {
+            "200": 179
+          },
+          "p95Ms": 602,
+          "p99Ms": 1043
+        },
+        "painel": {
+          "total": 180,
+          "status": {
+            "200": 180
+          },
+          "p95Ms": 314,
+          "p99Ms": 1087
+        },
+        "relatorioSincrono": {
+          "total": 45,
+          "status": {
+            "200": 45
+          },
+          "p95Ms": 1213,
+          "p99Ms": 1284
+        },
+        "resumoAtendente": {
+          "total": 120,
+          "status": {
+            "200": 117,
+            "503": 3
+          },
+          "p95Ms": 908,
+          "p99Ms": 1700
+        },
+        "relatorioMilChamadosAtendente": {
+          "total": 120,
+          "status": {
+            "200": 119,
+            "503": 1
+          },
+          "p95Ms": 1032,
+          "p99Ms": 1286
+        },
+        "abertura": {
+          "total": 120,
+          "status": {
+            "201": 120
+          },
+          "p95Ms": 1020,
+          "p99Ms": 1263
+        },
+        "upload": {
+          "total": 112,
+          "status": {
+            "201": 112
+          },
+          "p95Ms": 1298,
+          "p99Ms": 2072
+        }
+      },
+      "leiturasDeOutrosPortais": 2679,
+      "anexosComHashConferidoNaEmpresaDeCarga": 11,
+      "exportacoesVerificadas": [
+        {
+          "formato": "CSV",
+          "linhas": 51935,
+          "prontaEmMs": 201840,
+          "downloadMs": 581
+        },
+        {
+          "formato": "JSON",
+          "linhas": 33,
+          "prontaEmMs": 2458,
+          "downloadMs": 141
+        },
+        {
+          "formato": "JSON",
+          "linhas": 121,
+          "prontaEmMs": 1349,
+          "downloadMs": 116
+        },
+        {
+          "formato": "JSON",
+          "linhas": 7,
+          "prontaEmMs": 1459,
+          "downloadMs": 134
+        },
+        {
+          "formato": "JSON",
+          "linhas": 51935,
+          "prontaEmMs": 201758,
+          "downloadMs": 810
+        }
+      ]
+    },
+    "seisReferencia": {
+      "dataLocal": "2026-12-07",
+      "cenario": "Seis portais, versão anterior, quatro conexões",
+      "portaisNaConfiguracao": 6,
+      "duracaoSegundos": 180,
+      "atendentesAdicionaisNaEmpresaDeCarga": 12,
+      "atendentesComConsultasAnaliticas": 3,
+      "requisicoesMedidas": 19732,
+      "respostas503": {
+        "relatorio": 4,
+        "painel": 2
+      },
+      "poolEmpresaDeCarga": {
+        "maximo": 4,
+        "amostras": 165,
+        "amostrasComEspera": 124,
+        "falhasColeta": 0
+      },
+      "latenciasNaEmpresaDeCarga": {
+        "fila": {
+          "total": 784,
+          "status": {
+            "200": 784
+          },
+          "p95Ms": 354,
+          "p99Ms": 827
+        },
+        "filaSla": {
+          "total": 180,
+          "status": {
+            "200": 180
+          },
+          "p95Ms": 553,
+          "p99Ms": 968
+        },
+        "painel": {
+          "total": 179,
+          "status": {
+            "200": 178,
+            "503": 1
+          },
+          "p95Ms": 369,
+          "p99Ms": 762
+        },
+        "relatorioSincrono": {
+          "total": 45,
+          "status": {
+            "200": 43,
+            "503": 2
+          },
+          "p95Ms": 787,
+          "p99Ms": 1226
+        },
+        "resumoAtendente": {
+          "total": 120,
+          "status": {
+            "200": 118,
+            "503": 2
+          },
+          "p95Ms": 954,
+          "p99Ms": 1391
+        },
+        "relatorioMilChamadosAtendente": {
+          "total": 119,
+          "status": {
+            "200": 119
+          },
+          "p95Ms": 900,
+          "p99Ms": 2031
+        },
+        "abertura": {
+          "total": 120,
+          "status": {
+            "201": 120
+          },
+          "p95Ms": 883,
+          "p99Ms": 1441
+        },
+        "upload": {
+          "total": 112,
+          "status": {
+            "201": 112
+          },
+          "p95Ms": 1271,
+          "p99Ms": 1831
+        }
+      },
+      "leiturasDeOutrosPortais": 4812,
+      "anexosComHashConferidoNaEmpresaDeCarga": 11,
+      "exportacoesVerificadas": [
+        {
+          "formato": "CSV",
+          "linhas": 52177,
+          "prontaEmMs": 194415,
+          "downloadMs": 2185
+        },
+        {
+          "formato": "JSON",
+          "linhas": 52177,
+          "prontaEmMs": 194278,
+          "downloadMs": 2793
+        },
+        {
+          "formato": "JSON",
+          "linhas": 121,
+          "prontaEmMs": 3140,
+          "downloadMs": 483
+        },
+        {
+          "formato": "JSON",
+          "linhas": 7,
+          "prontaEmMs": 3118,
+          "downloadMs": 478
+        },
+        {
+          "formato": "JSON",
+          "linhas": 33,
+          "prontaEmMs": 3093,
+          "downloadMs": 340
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12000,
+          "prontaEmMs": 11396,
+          "downloadMs": 403
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12000,
+          "prontaEmMs": 14086,
+          "downloadMs": 734
+        }
+      ]
+    },
+    "seisAjuste4": {
+      "dataLocal": "2026-12-07",
+      "cenario": "Seis portais, ajuste com quatro conexões",
+      "portaisNaConfiguracao": 6,
+      "duracaoSegundos": 180,
+      "atendentesAdicionaisNaEmpresaDeCarga": 12,
+      "atendentesComConsultasAnaliticas": 3,
+      "requisicoesMedidas": 19694,
+      "respostas503": {
+        "relatorio": 3,
+        "painel": 1
+      },
+      "poolEmpresaDeCarga": {
+        "maximo": 4,
+        "amostras": 163,
+        "amostrasComEspera": 121,
+        "falhasColeta": 0
+      },
+      "latenciasNaEmpresaDeCarga": {
+        "fila": {
+          "total": 782,
+          "status": {
+            "200": 782
+          },
+          "p95Ms": 367,
+          "p99Ms": 808
+        },
+        "filaSla": {
+          "total": 177,
+          "status": {
+            "200": 177
+          },
+          "p95Ms": 669,
+          "p99Ms": 1492
+        },
+        "painel": {
+          "total": 179,
+          "status": {
+            "200": 179
+          },
+          "p95Ms": 568,
+          "p99Ms": 1083
+        },
+        "relatorioSincrono": {
+          "total": 45,
+          "status": {
+            "200": 45
+          },
+          "p95Ms": 1429,
+          "p99Ms": 2244
+        },
+        "resumoAtendente": {
+          "total": 119,
+          "status": {
+            "200": 118,
+            "503": 1
+          },
+          "p95Ms": 1254,
+          "p99Ms": 2172
+        },
+        "relatorioMilChamadosAtendente": {
+          "total": 118,
+          "status": {
+            "200": 117,
+            "503": 1
+          },
+          "p95Ms": 1415,
+          "p99Ms": 1774
+        },
+        "abertura": {
+          "total": 119,
+          "status": {
+            "201": 119
+          },
+          "p95Ms": 1158,
+          "p99Ms": 1786
+        },
+        "upload": {
+          "total": 110,
+          "status": {
+            "201": 110
+          },
+          "p95Ms": 1209,
+          "p99Ms": 3049
+        }
+      },
+      "leiturasDeOutrosPortais": 4577,
+      "anexosComHashConferidoNaEmpresaDeCarga": 11,
+      "exportacoesVerificadas": [
+        {
+          "formato": "CSV",
+          "linhas": 52424,
+          "prontaEmMs": 204511,
+          "downloadMs": 2012
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12012,
+          "prontaEmMs": 26355,
+          "downloadMs": 1725
+        },
+        {
+          "formato": "JSON",
+          "linhas": 7,
+          "prontaEmMs": 3091,
+          "downloadMs": 402
+        },
+        {
+          "formato": "JSON",
+          "linhas": 121,
+          "prontaEmMs": 3122,
+          "downloadMs": 539
+        },
+        {
+          "formato": "JSON",
+          "linhas": 33,
+          "prontaEmMs": 4411,
+          "downloadMs": 541
+        },
+        {
+          "formato": "JSON",
+          "linhas": 52424,
+          "prontaEmMs": 209517,
+          "downloadMs": 1128
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12012,
+          "prontaEmMs": 29917,
+          "downloadMs": 732
+        }
+      ]
+    },
+    "seisAjuste5": {
+      "dataLocal": "2026-12-07",
+      "cenario": "Seis portais, ajuste com cinco conexões",
+      "portaisNaConfiguracao": 6,
+      "duracaoSegundos": 180,
+      "atendentesAdicionaisNaEmpresaDeCarga": 12,
+      "atendentesComConsultasAnaliticas": 3,
+      "requisicoesMedidas": 19556,
+      "respostas503": {
+        "relatorio": 2,
+        "painel": 6
+      },
+      "poolEmpresaDeCarga": {
+        "maximo": 5,
+        "amostras": 166,
+        "amostrasComEspera": 109,
+        "falhasColeta": 0
+      },
+      "latenciasNaEmpresaDeCarga": {
+        "fila": {
+          "total": 781,
+          "status": {
+            "200": 781
+          },
+          "p95Ms": 362,
+          "p99Ms": 850
+        },
+        "filaSla": {
+          "total": 179,
+          "status": {
+            "200": 179
+          },
+          "p95Ms": 836,
+          "p99Ms": 1498
+        },
+        "painel": {
+          "total": 176,
+          "status": {
+            "200": 172,
+            "503": 4
+          },
+          "p95Ms": 447,
+          "p99Ms": 1178
+        },
+        "relatorioSincrono": {
+          "total": 45,
+          "status": {
+            "200": 45
+          },
+          "p95Ms": 1136,
+          "p99Ms": 2201
+        },
+        "resumoAtendente": {
+          "total": 119,
+          "status": {
+            "200": 119
+          },
+          "p95Ms": 1112,
+          "p99Ms": 2130
+        },
+        "relatorioMilChamadosAtendente": {
+          "total": 119,
+          "status": {
+            "200": 119
+          },
+          "p95Ms": 1200,
+          "p99Ms": 1960
+        },
+        "abertura": {
+          "total": 120,
+          "status": {
+            "201": 120
+          },
+          "p95Ms": 1265,
+          "p99Ms": 1729
+        },
+        "upload": {
+          "total": 111,
+          "status": {
+            "201": 111
+          },
+          "p95Ms": 1609,
+          "p99Ms": 2107
+        }
+      },
+      "leiturasDeOutrosPortais": 4632,
+      "anexosComHashConferidoNaEmpresaDeCarga": 11,
+      "exportacoesVerificadas": [
+        {
+          "formato": "CSV",
+          "linhas": 52544,
+          "prontaEmMs": 200541,
+          "downloadMs": 2065
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12024,
+          "prontaEmMs": 32261,
+          "downloadMs": 1941
+        },
+        {
+          "formato": "JSON",
+          "linhas": 52544,
+          "prontaEmMs": 199329,
+          "downloadMs": 2418
+        },
+        {
+          "formato": "JSON",
+          "linhas": 7,
+          "prontaEmMs": 3515,
+          "downloadMs": 707
+        },
+        {
+          "formato": "JSON",
+          "linhas": 121,
+          "prontaEmMs": 3288,
+          "downloadMs": 896
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12024,
+          "prontaEmMs": 24966,
+          "downloadMs": 384
+        },
+        {
+          "formato": "JSON",
+          "linhas": 33,
+          "prontaEmMs": 3716,
+          "downloadMs": 610
+        }
+      ]
+    },
+    "seisConfirmacao": {
+      "dataLocal": "2026-12-07",
+      "cenario": "Seis portais, confirmação com quatro conexões",
+      "portaisNaConfiguracao": 6,
+      "duracaoSegundos": 120,
+      "atendentesAdicionaisNaEmpresaDeCarga": 12,
+      "atendentesComConsultasAnaliticas": 3,
+      "requisicoesMedidas": 12368,
+      "respostas503": {
+        "relatorio": 5,
+        "painel": 0
+      },
+      "poolEmpresaDeCarga": {
+        "maximo": 4,
+        "amostras": 110,
+        "amostrasComEspera": 87,
+        "falhasColeta": 0
+      },
+      "latenciasNaEmpresaDeCarga": {
+        "fila": {
+          "total": 499,
+          "status": {
+            "200": 499
+          },
+          "p95Ms": 495,
+          "p99Ms": 726
+        },
+        "filaSla": {
+          "total": 120,
+          "status": {
+            "200": 120
+          },
+          "p95Ms": 565,
+          "p99Ms": 856
+        },
+        "painel": {
+          "total": 119,
+          "status": {
+            "200": 119
+          },
+          "p95Ms": 561,
+          "p99Ms": 966
+        },
+        "relatorioSincrono": {
+          "total": 30,
+          "status": {
+            "200": 28,
+            "503": 2
+          },
+          "p95Ms": 1193,
+          "p99Ms": 1402
+        },
+        "resumoAtendente": {
+          "total": 79,
+          "status": {
+            "200": 79
+          },
+          "p95Ms": 1347,
+          "p99Ms": 2262
+        },
+        "relatorioMilChamadosAtendente": {
+          "total": 80,
+          "status": {
+            "200": 80
+          },
+          "p95Ms": 1217,
+          "p99Ms": 1683
+        },
+        "abertura": {
+          "total": 80,
+          "status": {
+            "201": 80
+          },
+          "p95Ms": 1015,
+          "p99Ms": 1512
+        },
+        "upload": {
+          "total": 74,
+          "status": {
+            "201": 74
+          },
+          "p95Ms": 1420,
+          "p99Ms": 2262
+        }
+      },
+      "leiturasDeOutrosPortais": 3066,
+      "anexosComHashConferidoNaEmpresaDeCarga": 7,
+      "exportacoesVerificadas": [
+        {
+          "formato": "CSV",
+          "linhas": 52665,
+          "prontaEmMs": 166367,
+          "downloadMs": 322
+        },
+        {
+          "formato": "JSON",
+          "linhas": 52665,
+          "prontaEmMs": 166149,
+          "downloadMs": 590
+        },
+        {
+          "formato": "JSON",
+          "linhas": 7,
+          "prontaEmMs": 2112,
+          "downloadMs": 1558
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12036,
+          "prontaEmMs": 26321,
+          "downloadMs": 467
+        },
+        {
+          "formato": "JSON",
+          "linhas": 12036,
+          "prontaEmMs": 24445,
+          "downloadMs": 368
+        },
+        {
+          "formato": "JSON",
+          "linhas": 33,
+          "prontaEmMs": 2083,
+          "downloadMs": 1440
+        },
+        {
+          "formato": "JSON",
+          "linhas": 121,
+          "prontaEmMs": 2098,
+          "downloadMs": 1553
+        }
+      ]
+    }
+  },
+  "sql": {
+    "dataLocal": "2026-12-07",
+    "metodo": "EXPLAIN (ANALYZE, BUFFERS), mediana de cinco execuções por consulta e etapa",
+    "chamados": 200000,
+    "resultado": {
+      "filaGeral": {
+        "antes": {
+          "milissegundos": 43.432,
+          "blocos": 10000,
+          "plano": "Limit"
+        },
+        "depois": {
+          "milissegundos": 0.139,
+          "blocos": 23,
+          "plano": "idx_chamados_fila_atualizacao"
+        }
+      },
+      "filaSolicitante": {
+        "antes": {
+          "milissegundos": 2.349,
+          "blocos": 2007,
+          "plano": "Limit"
+        },
+        "depois": {
+          "milissegundos": 0.176,
+          "blocos": 24,
+          "plano": "idx_chamados_fila_solicitante_atualizacao"
+        }
+      },
+      "filaSla": {
+        "antes": {
+          "milissegundos": 0.214,
+          "blocos": 45,
+          "plano": "ensaio_ordem_sla"
+        },
+        "depois": {
+          "milissegundos": 0.206,
+          "blocos": 45,
+          "plano": "ensaio_ordem_sla"
+        }
+      },
+      "totalSla": {
+        "antes": {
+          "milissegundos": 55.486,
+          "blocos": 10000,
+          "plano": "Aggregate"
+        },
+        "depois": {
+          "milissegundos": 55.12,
+          "blocos": 10000,
+          "plano": "Aggregate"
+        }
+      }
+    }
+  },
+  "verificacoes": {
+    "dominiosHttpsValidados": 6,
+    "testesDePrivacidadeAprovados": 5,
+    "indicesConferidosPorBanco": 13,
+    "bancosConferidos": 6,
+    "indicesValidosNasBasesConferidas": 78
+  }
+}
