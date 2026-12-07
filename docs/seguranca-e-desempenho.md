@@ -86,4 +86,8 @@ Na confirmação, os cinco HTTP 503 ocorreram em relatórios síncronos ao ating
 
 Em outra rodada, quatro portais concluíram **17.521 requisições em 180 s** enquanto duas exportações de **51.935 chamados** eram geradas. Houve quatro HTTP 503 controlados em relatórios síncronos. Em um ensaio separado de retomada, o reinício ocorreu após a gravação de 2.000 linhas e o arquivo final reuniu **52.747 chamados**, sem identificadores duplicados.
 
+### Ajuste no resumo de relatórios
+
+Uma prova controlada reteve temporariamente a vaga analítica da empresa e fez **12 pedidos idênticos** de resumo em paralelo. Antes do ajuste, quatro passaram e oito receberam HTTP 503 por fila cheia. Com o compartilhamento do cálculo em andamento para a mesma conta de administrador, empresa e período, **os 12 passaram**, com 11 pedidos atendidos pelo mesmo cálculo. A fila de SLA respondeu HTTP 200 nas duas versões. As consultas detalhadas com bloqueio prolongado continuam protegidas pelo HTTP 503 com `Retry-After`.
+
 Os resultados descrevem esses cenários e essa infraestrutura de homologação. Os agregados incluem os p95 e p99, o tamanho do pool, a espera por conexões e os tempos das exportações. [Consultar os dados das rodadas](evidencias-homologacao.json)

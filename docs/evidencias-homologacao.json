@@ -895,5 +895,30 @@
     "indicesConferidosPorBanco": 13,
     "bancosConferidos": 6,
     "indicesValidosNasBasesConferidas": 78
+  },
+  "provaResumosConcorrentes": {
+    "dataLocal": "2026-12-07",
+    "conexoesPorEmpresa": 4,
+    "pedidosIdenticosEmParalelo": 12,
+    "tempoDeRetencaoAntesDaLiberacaoMs": 650,
+    "antes": {
+      "statusHttp": {
+        "200": 4,
+        "503": 8
+      },
+      "statusFilaSla": 200
+    },
+    "depois": {
+      "statusHttp": {
+        "200": 12,
+        "503": 0
+      },
+      "compartilhamentos": 11,
+      "statusFilaSla": 200
+    },
+    "provaSeparadaBloqueioProlongado": {
+      "statusHttp": 503,
+      "retryAfterEmSegundos": 2
+    }
   }
 }

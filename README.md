@@ -42,7 +42,7 @@ Este portfólio reúne a documentação, as telas do sistema e os resultados dos
 
 | Ensaio | Resultado |
 | --- | --- |
-| Regressão automatizada | 145 testes de backend e 43 de frontend aprovados em homologação. |
+| Regressão automatizada | 146 testes de backend e 43 de frontend aprovados em homologação. |
 | Operação funcional em homologação | Encaminhamento em 10 categorias e 6 equipes, resolução, fechamento, três resultados de compra, anexo, exportação CSV e autorização por perfil conferidos. |
 | Acesso por perfil | Quatro sessões no Chrome, com bloqueio de acesso cruzado na busca, nos detalhes, nos comentários e no download de anexos. |
 | Exportação interrompida | Reinício após gravar 2.000 linhas e retomada até **52.747 chamados**, sem identificadores duplicados. |
