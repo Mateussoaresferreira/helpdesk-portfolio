@@ -920,5 +920,750 @@
       "statusHttp": 503,
       "retryAfterEmSegundos": 2
     }
+  },
+  "picosLeituraHttps": {
+    "dataLocal": "2026-12-07",
+    "inquilinos": 6,
+    "nucleosFisicosHost": 2,
+    "conexoesPorEmpresa": 4,
+    "limiteDoGeradorEmVoo": 96,
+    "duracaoDeCadaPatamarSegundos": 10,
+    "rodadas": {
+      "baseline": [
+        {
+          "taxaOfertadaPorSegundo": 60,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 600,
+          "descartadas": 115,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 21,
+          "respostasPorSegundoComDrenagem": 42,
+          "total": {
+            "total": 485,
+            "status": {
+              "200": 482,
+              "503": 3
+            },
+            "p95Ms": 3301,
+            "p99Ms": 4027
+          },
+          "porRota": {
+            "fila": {
+              "total": 245,
+              "status": {
+                "200": 245
+              },
+              "p95Ms": 3213,
+              "p99Ms": 3865
+            },
+            "sla": {
+              "total": 125,
+              "status": {
+                "200": 125
+              },
+              "p95Ms": 3321,
+              "p99Ms": 4387
+            },
+            "painel": {
+              "total": 66,
+              "status": {
+                "200": 64,
+                "503": 2
+              },
+              "p95Ms": 2365,
+              "p99Ms": 3569
+            },
+            "resumo": {
+              "total": 49,
+              "status": {
+                "200": 48,
+                "503": 1
+              },
+              "p95Ms": 3647,
+              "p99Ms": 3930
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 68,
+            "amostrasComEspera": 9,
+            "esperaMaximaPorPool": 13,
+            "cpuPostgresAmostraPercentualPorNucleo": 33.66
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 120,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1200,
+          "descartadas": 477,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 16,
+          "respostasPorSegundoComDrenagem": 68,
+          "total": {
+            "total": 723,
+            "status": {
+              "200": 722,
+              "503": 1
+            },
+            "p95Ms": 2176,
+            "p99Ms": 2448
+          },
+          "porRota": {
+            "fila": {
+              "total": 372,
+              "status": {
+                "200": 372
+              },
+              "p95Ms": 2203,
+              "p99Ms": 2428
+            },
+            "sla": {
+              "total": 173,
+              "status": {
+                "200": 173
+              },
+              "p95Ms": 2279,
+              "p99Ms": 2709
+            },
+            "painel": {
+              "total": 94,
+              "status": {
+                "200": 94
+              },
+              "p95Ms": 1840,
+              "p99Ms": 2244
+            },
+            "resumo": {
+              "total": 84,
+              "status": {
+                "200": 83,
+                "503": 1
+              },
+              "p95Ms": 2111,
+              "p99Ms": 2401
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 62,
+            "amostrasComEspera": 9,
+            "esperaMaximaPorPool": 12,
+            "cpuPostgresAmostraPercentualPorNucleo": 123.71
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 168,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1680,
+          "descartadas": 830,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 16,
+          "respostasPorSegundoComDrenagem": 81,
+          "total": {
+            "total": 850,
+            "status": {
+              "200": 850
+            },
+            "p95Ms": 2205,
+            "p99Ms": 2556
+          },
+          "porRota": {
+            "fila": {
+              "total": 442,
+              "status": {
+                "200": 442
+              },
+              "p95Ms": 2323,
+              "p99Ms": 2631
+            },
+            "sla": {
+              "total": 199,
+              "status": {
+                "200": 199
+              },
+              "p95Ms": 2221,
+              "p99Ms": 2690
+            },
+            "painel": {
+              "total": 116,
+              "status": {
+                "200": 116
+              },
+              "p95Ms": 1529,
+              "p99Ms": 2033
+            },
+            "resumo": {
+              "total": 93,
+              "status": {
+                "200": 93
+              },
+              "p95Ms": 2131,
+              "p99Ms": 2683
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 61,
+            "amostrasComEspera": 9,
+            "esperaMaximaPorPool": 13,
+            "cpuPostgresAmostraPercentualPorNucleo": 60.86
+          }
+        }
+      ],
+      "baseline-reteste": [
+        {
+          "taxaOfertadaPorSegundo": 60,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 600,
+          "descartadas": 0,
+          "picoEmVoo": 23,
+          "p99AtrasoDoGeradorMs": 15,
+          "respostasPorSegundoComDrenagem": 60,
+          "total": {
+            "total": 600,
+            "status": {
+              "200": 600
+            },
+            "p95Ms": 256,
+            "p99Ms": 399
+          },
+          "porRota": {
+            "fila": {
+              "total": 300,
+              "status": {
+                "200": 300
+              },
+              "p95Ms": 293,
+              "p99Ms": 399
+            },
+            "sla": {
+              "total": 150,
+              "status": {
+                "200": 150
+              },
+              "p95Ms": 256,
+              "p99Ms": 304
+            },
+            "painel": {
+              "total": 90,
+              "status": {
+                "200": 90
+              },
+              "p95Ms": 190,
+              "p99Ms": 233
+            },
+            "resumo": {
+              "total": 60,
+              "status": {
+                "200": 60
+              },
+              "p95Ms": 341,
+              "p99Ms": 708
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 53,
+            "amostrasComEspera": 0,
+            "esperaMaximaPorPool": 0,
+            "cpuPostgresAmostraPercentualPorNucleo": 75.61
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 120,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1200,
+          "descartadas": 143,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 15,
+          "respostasPorSegundoComDrenagem": 104,
+          "total": {
+            "total": 1057,
+            "status": {
+              "200": 1057
+            },
+            "p95Ms": 1693,
+            "p99Ms": 1967
+          },
+          "porRota": {
+            "fila": {
+              "total": 532,
+              "status": {
+                "200": 532
+              },
+              "p95Ms": 1708,
+              "p99Ms": 1967
+            },
+            "sla": {
+              "total": 266,
+              "status": {
+                "200": 266
+              },
+              "p95Ms": 1719,
+              "p99Ms": 2079
+            },
+            "painel": {
+              "total": 159,
+              "status": {
+                "200": 159
+              },
+              "p95Ms": 780,
+              "p99Ms": 1379
+            },
+            "resumo": {
+              "total": 100,
+              "status": {
+                "200": 100
+              },
+              "p95Ms": 1670,
+              "p99Ms": 1998
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 50,
+            "amostrasComEspera": 7,
+            "esperaMaximaPorPool": 14,
+            "cpuPostgresAmostraPercentualPorNucleo": 95.49
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 168,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1680,
+          "descartadas": 237,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 14,
+          "respostasPorSegundoComDrenagem": 133,
+          "total": {
+            "total": 1443,
+            "status": {
+              "200": 1443
+            },
+            "p95Ms": 1170,
+            "p99Ms": 1671
+          },
+          "porRota": {
+            "fila": {
+              "total": 731,
+              "status": {
+                "200": 731
+              },
+              "p95Ms": 1210,
+              "p99Ms": 1768
+            },
+            "sla": {
+              "total": 352,
+              "status": {
+                "200": 352
+              },
+              "p95Ms": 1182,
+              "p99Ms": 1640
+            },
+            "painel": {
+              "total": 216,
+              "status": {
+                "200": 216
+              },
+              "p95Ms": 946,
+              "p99Ms": 1128
+            },
+            "resumo": {
+              "total": 144,
+              "status": {
+                "200": 144
+              },
+              "p95Ms": 1300,
+              "p99Ms": 2035
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 51,
+            "amostrasComEspera": 9,
+            "esperaMaximaPorPool": 15,
+            "cpuPostgresAmostraPercentualPorNucleo": 153
+          }
+        }
+      ],
+      "depois": [
+        {
+          "taxaOfertadaPorSegundo": 60,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 600,
+          "descartadas": 68,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 20,
+          "respostasPorSegundoComDrenagem": 48,
+          "total": {
+            "total": 532,
+            "status": {
+              "200": 532
+            },
+            "p95Ms": 2574,
+            "p99Ms": 3145
+          },
+          "porRota": {
+            "fila": {
+              "total": 265,
+              "status": {
+                "200": 265
+              },
+              "p95Ms": 2534,
+              "p99Ms": 3026
+            },
+            "sla": {
+              "total": 135,
+              "status": {
+                "200": 135
+              },
+              "p95Ms": 2687,
+              "p99Ms": 3240
+            },
+            "painel": {
+              "total": 83,
+              "status": {
+                "200": 83
+              },
+              "p95Ms": 1964,
+              "p99Ms": 2763
+            },
+            "resumo": {
+              "total": 49,
+              "status": {
+                "200": 49
+              },
+              "p95Ms": 2925,
+              "p99Ms": 3282
+            }
+          },
+          "recursos": {
+            "amostras": 8,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 66,
+            "amostrasComEspera": 8,
+            "esperaMaximaPorPool": 12,
+            "cpuPostgresAmostraPercentualPorNucleo": 39.47
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 120,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1200,
+          "descartadas": 424,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 16,
+          "respostasPorSegundoComDrenagem": 71,
+          "total": {
+            "total": 776,
+            "status": {
+              "200": 776
+            },
+            "p95Ms": 2087,
+            "p99Ms": 2551
+          },
+          "porRota": {
+            "fila": {
+              "total": 401,
+              "status": {
+                "200": 401
+              },
+              "p95Ms": 2133,
+              "p99Ms": 2499
+            },
+            "sla": {
+              "total": 188,
+              "status": {
+                "200": 188
+              },
+              "p95Ms": 2313,
+              "p99Ms": 2590
+            },
+            "painel": {
+              "total": 105,
+              "status": {
+                "200": 105
+              },
+              "p95Ms": 1800,
+              "p99Ms": 2052
+            },
+            "resumo": {
+              "total": 82,
+              "status": {
+                "200": 82
+              },
+              "p95Ms": 1888,
+              "p99Ms": 2328
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 60,
+            "amostrasComEspera": 9,
+            "esperaMaximaPorPool": 12,
+            "cpuPostgresAmostraPercentualPorNucleo": 20.78
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 168,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1680,
+          "descartadas": 684,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 16,
+          "respostasPorSegundoComDrenagem": 87,
+          "total": {
+            "total": 996,
+            "status": {
+              "200": 996
+            },
+            "p95Ms": 2015,
+            "p99Ms": 2679
+          },
+          "porRota": {
+            "fila": {
+              "total": 495,
+              "status": {
+                "200": 495
+              },
+              "p95Ms": 2102,
+              "p99Ms": 2679
+            },
+            "sla": {
+              "total": 268,
+              "status": {
+                "200": 268
+              },
+              "p95Ms": 2049,
+              "p99Ms": 2577
+            },
+            "painel": {
+              "total": 150,
+              "status": {
+                "200": 150
+              },
+              "p95Ms": 1845,
+              "p99Ms": 3076
+            },
+            "resumo": {
+              "total": 83,
+              "status": {
+                "200": 83
+              },
+              "p95Ms": 1940,
+              "p99Ms": 2269
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 57,
+            "amostrasComEspera": 9,
+            "esperaMaximaPorPool": 12,
+            "cpuPostgresAmostraPercentualPorNucleo": 95.47
+          }
+        }
+      ],
+      "depois-reteste": [
+        {
+          "taxaOfertadaPorSegundo": 60,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 600,
+          "descartadas": 0,
+          "picoEmVoo": 11,
+          "p99AtrasoDoGeradorMs": 15,
+          "respostasPorSegundoComDrenagem": 59,
+          "total": {
+            "total": 600,
+            "status": {
+              "200": 600
+            },
+            "p95Ms": 133,
+            "p99Ms": 246
+          },
+          "porRota": {
+            "fila": {
+              "total": 300,
+              "status": {
+                "200": 300
+              },
+              "p95Ms": 91,
+              "p99Ms": 154
+            },
+            "sla": {
+              "total": 150,
+              "status": {
+                "200": 150
+              },
+              "p95Ms": 122,
+              "p99Ms": 176
+            },
+            "painel": {
+              "total": 90,
+              "status": {
+                "200": 90
+              },
+              "p95Ms": 109,
+              "p99Ms": 175
+            },
+            "resumo": {
+              "total": 60,
+              "status": {
+                "200": 60
+              },
+              "p95Ms": 288,
+              "p99Ms": 463
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 29,
+            "amostrasComEspera": 0,
+            "esperaMaximaPorPool": 0,
+            "cpuPostgresAmostraPercentualPorNucleo": 72.14
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 120,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1200,
+          "descartadas": 0,
+          "picoEmVoo": 47,
+          "p99AtrasoDoGeradorMs": 14,
+          "respostasPorSegundoComDrenagem": 120,
+          "total": {
+            "total": 1200,
+            "status": {
+              "200": 1200
+            },
+            "p95Ms": 355,
+            "p99Ms": 436
+          },
+          "porRota": {
+            "fila": {
+              "total": 600,
+              "status": {
+                "200": 600
+              },
+              "p95Ms": 352,
+              "p99Ms": 437
+            },
+            "sla": {
+              "total": 300,
+              "status": {
+                "200": 300
+              },
+              "p95Ms": 382,
+              "p99Ms": 426
+            },
+            "painel": {
+              "total": 180,
+              "status": {
+                "200": 180
+              },
+              "p95Ms": 162,
+              "p99Ms": 314
+            },
+            "resumo": {
+              "total": 120,
+              "status": {
+                "200": 120
+              },
+              "p95Ms": 414,
+              "p99Ms": 457
+            }
+          },
+          "recursos": {
+            "amostras": 10,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 49,
+            "amostrasComEspera": 1,
+            "esperaMaximaPorPool": 3,
+            "cpuPostgresAmostraPercentualPorNucleo": 102.98
+          }
+        },
+        {
+          "taxaOfertadaPorSegundo": 168,
+          "duracaoSegundos": 10,
+          "portais": 6,
+          "programadas": 1680,
+          "descartadas": 614,
+          "picoEmVoo": 96,
+          "p99AtrasoDoGeradorMs": 15,
+          "respostasPorSegundoComDrenagem": 91,
+          "total": {
+            "total": 1066,
+            "status": {
+              "200": 1063,
+              "503": 3
+            },
+            "p95Ms": 2135,
+            "p99Ms": 2946
+          },
+          "porRota": {
+            "fila": {
+              "total": 532,
+              "status": {
+                "200": 532
+              },
+              "p95Ms": 2234,
+              "p99Ms": 2936
+            },
+            "sla": {
+              "total": 256,
+              "status": {
+                "200": 256
+              },
+              "p95Ms": 2374,
+              "p99Ms": 3175
+            },
+            "painel": {
+              "total": 168,
+              "status": {
+                "200": 168
+              },
+              "p95Ms": 1897,
+              "p99Ms": 2962
+            },
+            "resumo": {
+              "total": 110,
+              "status": {
+                "200": 107,
+                "503": 3
+              },
+              "p95Ms": 1810,
+              "p99Ms": 2519
+            }
+          },
+          "recursos": {
+            "amostras": 11,
+            "falhas": 0,
+            "cpuApiPicoPercentual": 64,
+            "amostrasComEspera": 9,
+            "esperaMaximaPorPool": 15,
+            "cpuPostgresAmostraPercentualPorNucleo": 141.05
+          }
+        }
+      ]
+    }
   }
 }

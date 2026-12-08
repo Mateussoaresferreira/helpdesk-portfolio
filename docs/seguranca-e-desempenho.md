@@ -90,4 +90,19 @@ Em outra rodada, quatro portais concluíram **17.521 requisições em 180 s** en
 
 Uma prova controlada reteve temporariamente a vaga analítica da empresa e fez **12 pedidos idênticos** de resumo em paralelo. Antes do ajuste, quatro passaram e oito receberam HTTP 503 por fila cheia. Com o compartilhamento do cálculo em andamento para a mesma conta de administrador, empresa e período, **os 12 passaram**, com 11 pedidos atendidos pelo mesmo cálculo. A fila de SLA respondeu HTTP 200 nas duas versões. As consultas detalhadas com bloqueio prolongado continuam protegidas pelo HTTP 503 com `Retry-After`.
 
+### Picos de leitura em taxa fixa
+
+A prova de 7 de dezembro de 2026 usou os seis portais via HTTPS. O gerador programou etapas de dez segundos com fila, SLA, painel e resumo de relatórios. A API, o PostgreSQL e o gerador rodaram na mesma máquina, com dois núcleos físicos e quatro conexões por empresa. O gerador registrou as solicitações que deixou de enviar ao chegar ao seu limite de 96 requisições simultâneas. O p95 utiliza as respostas HTTP 200. [Modelo de teste por taxa de chegada](https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/)
+
+A consulta de autorização passou a validar sessão, revogação e MFA em uma única leitura sem transação explícita. O teste no SaaS confirmou que um JWT emitido antes do logout passou a receber HTTP 401 após o encerramento da sessão.
+
+| Taxa programada | Enviadas antes → depois | p95 antes → depois | HTTP 503 depois |
+| --- | ---: | ---: | ---: |
+| 60 req/s | 600 → 600 | 256 ms → 133 ms | 0 |
+| 120 req/s | 1.057 → 1.200 | 1.693 ms → 355 ms | 0 |
+| 168 req/s | 1.443 → 1.066 | 1.170 ms → 2.135 ms | 3 |
+
+
+A tabela compara os retestes com a aplicação já exercitada. A 120 req/s, as 1.200 solicitações foram enviadas e concluídas. A 168 req/s, o gerador deixou de enviar 614 e a espera chegou a 15 requisições no mesmo pool. As quatro rodadas, incluindo as iniciais, estão no JSON de evidências. O teste mede picos curtos de leitura na homologação.
+
 Os resultados descrevem esses cenários e essa infraestrutura de homologação. Os agregados incluem os p95 e p99, o tamanho do pool, a espera por conexões e os tempos das exportações. [Consultar os dados das rodadas](evidencias-homologacao.json)
