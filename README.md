@@ -38,7 +38,9 @@ Este portfólio reúne a documentação, as telas do sistema e os resultados dos
 
 ## Evidências de homologação local
 
-[Ver resultados de carga HTTP, índices e testes de isolamento](docs/seguranca-e-desempenho.md)
+**Teste desde a partida da API.** Seis empresas geraram **42.333 requisições em seis minutos**, incluindo **1.303 relatórios síncronos**, 285 aberturas de chamados e 270 envios de anexos. O ensaio registrou **zero timeout de conexão e zero HTTP 5xx**. As sete exportações foram conferidas, com **54.286 chamados** em cada um dos dois maiores arquivos.
+
+A API valida as conexões de cada empresa antes de liberar o portal. Painel e relatórios usam uma fila limitada. Os trabalhadores de exportação pausam entre lotes quando o atendimento precisa das conexões. [Ver as rodadas anteriores, os índices e os testes de isolamento](docs/seguranca-e-desempenho.md)
 
 | Ensaio | Resultado |
 | --- | --- |
